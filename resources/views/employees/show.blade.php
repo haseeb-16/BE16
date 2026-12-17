@@ -1,0 +1,1 @@
+@extends('layouts.app') @section('content')<h1>{{$employee->full_name}}</h1><p>Email: {{$employee->email}}</p><p>Department: {{$employee->department?->name}}</p><p>Designation: {{$employee->designation?->name}}</p><p>Hire date: {{$employee->hire_date?->format('d M Y')}}</p><p>Salary: {{$employee->salary}}</p><a href="{{route('employees.index')}}">Back</a>@endsection
